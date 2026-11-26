@@ -1,0 +1,34 @@
+.finder-section { background: var(--bg); padding-top: 10vh; padding-bottom: 16vh; }
+.finder {
+  border-radius: 32px; padding: clamp(24px, 5vw, 64px);
+  background:
+    radial-gradient(circle at 85% 0%, rgba(30, 107, 255, 0.45), transparent 50%),
+    radial-gradient(circle at 0% 100%, rgba(61, 224, 255, 0.15), transparent 45%),
+    var(--bg-2);
+  border: 1px solid var(--line);
+  display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px;
+}
+.finder form { display: grid; gap: 22px; }
+.field label {
+  display: block; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 10px;
+}
+.field input {
+  width: 100%; background: transparent; border: 0; border-bottom: 1px solid var(--line);
+  color: var(--text); font-weight: 500; font-size: clamp(18px, 2vw, 24px);
+  padding: 8px 0 12px; outline: none; transition: border-color 0.2s;
+}
+.field input:focus { border-color: var(--cyan); }
+.field input.error { border-color: #ff4d6d; }
+.field input::placeholder { color: rgba(255, 255, 255, 0.25); }
+
+.opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.opts button { padding: 10px 16px; border-radius: 999px; border: 1px solid var(--line); font-size: 14px; transition: all 0.2s; }
+.opts button:hover { border-color: var(--text); }
+.opts button.on { background: var(--text); color: var(--bg); border-color: var(--text); }
+
+.finder .submit { justify-self: start; font-size: 16px; padding: 16px 26px; }
+.finder small { color: var(--muted); }
+.finder small a { color: var(--cyan); }
+
+@media (max-width: 900px) { .finder { grid-template-columns: 1fr; } }

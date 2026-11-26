@@ -1,0 +1,26 @@
+.footer {
+  position: relative; z-index: 2; background: var(--bg);
+  padding: 10vh var(--pad) 28px; border-top: 1px solid var(--line); overflow: hidden;
+}
+.footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.footer h5 {
+  font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 14px; font-weight: 500;
+}
+.footer-grid a { display: block; font-size: clamp(16px, 1.4vw, 20px); margin-bottom: 8px; transition: color 0.2s; }
+.footer-grid a:hover { color: var(--cyan); }
+.footer-brands a { font-size: 16px; color: var(--muted); }
+
+.mega {
+  font-family: var(--display); font-weight: 900; text-transform: lowercase; letter-spacing: -0.06em;
+  font-size: 21vw; line-height: 0.85; margin-top: 8vh; white-space: nowrap;
+}
+.mega b { color: var(--blue); font-weight: 900; }
+.mega .outline { -webkit-text-stroke: 2px var(--text); }
+
+.footer-copy {
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  color: var(--muted); font-size: 13px; margin-top: 24px; padding-right: 80px;
+}
+@media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; } }

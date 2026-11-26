@@ -1,0 +1,27 @@
+.life { background: var(--bg); padding: 16vh 0 20vh; overflow: hidden; }
+.life-word {
+  position: absolute; top: 6vh; left: 0; white-space: nowrap; pointer-events: none;
+  font-family: var(--display); font-weight: 900; text-transform: uppercase;
+  font-size: 16vw; line-height: 1; color: transparent; -webkit-text-stroke: 1px rgba(255, 255, 255, 0.08);
+}
+.life-head { position: relative; max-width: 900px; }
+
+.life-grid {
+  position: relative; margin-top: 8vh;
+  display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 22vw; gap: 18px;
+}
+.life-tile { position: relative; border-radius: 22px; overflow: hidden; border: 1px solid var(--line); }
+.life-tile.tall { grid-row: span 2; }
+.life-tile.wide { grid-column: span 2; }
+.life-tile img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.9s var(--ease); }
+.life-tile:hover img { transform: scale(1.06); }
+.life-tile figcaption {
+  position: absolute; left: 14px; bottom: 14px;
+  font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600;
+  padding: 8px 12px; border-radius: 99px; background: rgba(5, 6, 10, 0.6); backdrop-filter: blur(8px);
+  border: 1px solid var(--line);
+}
+
+@media (max-width: 800px) {
+  .life-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 44vw; gap: 10px; }
+}

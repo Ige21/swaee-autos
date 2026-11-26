@@ -1,0 +1,13 @@
+.marquee {
+  position: relative; z-index: 3; overflow: hidden; white-space: nowrap;
+  padding: 16px 0;
+  font-family: var(--display); font-weight: 800; text-transform: uppercase;
+  font-size: clamp(18px, 2.6vw, 34px);
+}
+.marquee.blue { background: var(--blue); color: #fff; transform: rotate(-2deg) scale(1.05); }
+.marquee.white { background: var(--text); color: var(--bg); transform: rotate(1.5deg) scale(1.05); margin-top: -10px; }
+.marquee-track { display: inline-flex; animation: marquee 24s linear infinite; }
+.marquee.white .marquee-track { animation-direction: reverse; }
+.marquee span { padding: 0 28px; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }

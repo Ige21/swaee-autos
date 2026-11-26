@@ -1,0 +1,15 @@
+.fab {
+  position: fixed; right: 20px; bottom: 20px; z-index: 50;
+  width: 60px; height: 60px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--green); color: #fff;
+  box-shadow: 0 10px 30px -6px rgba(37, 211, 102, 0.7);
+  transition: transform 0.2s;
+}
+.fab:hover { transform: scale(1.08) rotate(-8deg); }
+.fab svg { width: 30px; height: 30px; }
+.fab::before {
+  content: ''; position: absolute; inset: 0; border-radius: 50%;
+  border: 2px solid var(--green); animation: fabPing 2s infinite;
+}
+@keyframes fabPing { to { transform: scale(1.6); opacity: 0; } }
